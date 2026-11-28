@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Fahsall Premium — Your Digital Lifestyle. Temukan layanan digital resmi dalam satu tempat.">
+<title>Fahsall Premium — Your Digital Lifestyle</title>
+<style>
+:root{--bg:#090b10;--panel:#121720;--panel2:#171e29;--gold:#d6b66c;--gold2:#f0d99b;--muted:#aab1bd;--white:#f7f7f5;--line:#2b3039}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090b10ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:2px;font-size:21px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:25px;color:#d4d7dd;font-size:13px}.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:12px 18px;background:var(--gold);color:#111;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-1px)}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.hero{padding:86px 0 72px;background:radial-gradient(ellipse at 80% 15%,#57451e55,transparent 36%),linear-gradient(135deg,#0b0e14,#111722 65%,#0b0e14);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.08;letter-spacing:-2px;max-width:730px;margin:17px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{color:var(--muted);max-width:580px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:38px;color:#c4c8d0;font-size:12px}.trust span:before{content:"✦";color:var(--gold);margin-right:8px}
+section{padding:68px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.section-head h2{font-size:30px;margin:5px 0}.section-head p{color:var(--muted);margin:0;font-size:14px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);background:transparent;color:#d6d9df;padding:8px 13px;border-radius:30px;cursor:pointer}.filter.active,.filter:hover{border-color:var(--gold);color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;min-height:230px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#8d7545}.product-top{display:flex;align-items:center;justify-content:space-between}.product-icon{width:48px;height:48px;border-radius:13px;background:#242a34;display:grid;place-items:center;color:var(--gold);font-size:18px;font-weight:900}.tag{font-size:10px;color:var(--gold);border:1px solid #66552f;border-radius:30px;padding:4px 8px}.card h3{margin:17px 0 4px;font-size:18px}.card p{color:var(--muted);font-size:13px;margin:0 0 18px}.card-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px}.price{font-size:12px;color:#d8dbe1}.price b{display:block;color:var(--gold);font-size:14px}
+.note{border:1px solid #66552f;background:#211c11;border-radius:12px;padding:14px 16px;color:#e6d8b4;font-size:12px;margin-top:22px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.feature b{display:block;margin:8px 0}.feature p{margin:0;color:var(--muted);font-size:13px}
+.contact{background:linear-gradient(120deg,#17140d,#111720);border:1px solid #5a4b2c;border-radius:20px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:20px}.contact h2{margin:4px 0 8px}.contact p{margin:0;color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:9;border-radius:50px;box-shadow:0 8px 30px #0009}
+.empty{display:none;color:var(--muted);padding:20px}
+@media(max-width:760px){.nav{height:66px}.navlinks{gap:12px;font-size:11px}.nav .btn{display:none}.hero{padding:65px 0 55px}.grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.navlinks a:nth-child(2){display:none}.grid{grid-template-columns:1fr}.card{min-height:205px}.hero h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">FAHSALL<span>.</span></a>
+  <nav class="navlinks"><a href="#home">Home</a><a href="#produk">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#kontak">Kontak</a></nav>
+  <a class="btn" href="#produk">Lihat Produk</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Your Digital Lifestyle</div>
+  <h1>Upgrade Your <em>Digital</em> Experience.</h1>
+  <p>Temukan pilihan layanan digital dan produk berlangganan resmi dalam satu tempat. Pilih produk, tanyakan ketersediaan, lalu pesan melalui WhatsApp.</p>
+  <div class="hero-actions"><a class="btn" href="#produk">Jelajahi Katalog</a><a class="btn outline" href="#kontak">Hubungi Admin</a></div>
+  <div class="trust"><span>Informasi transparan</span><span>Bantuan admin</span><span>Produk sesuai ketentuan resmi</span></div>
+</div></section>
+<section id="produk"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Katalog pilihan</div><h2>Explore Products</h2><p>Pilih kategori untuk melihat layanan yang tersedia.</p></div></div>
+  <div class="filters">
+    <button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="streaming">Streaming</button><button class="filter" data-filter="music">Musik</button><button class="filter" data-filter="productivity">Produktivitas</button>
+  </div>
+  <div class="grid" id="catalog">
+    <article class="card" data-category="streaming"><div class="product-top"><div class="product-icon">N</div><span class="tag">STREAMING</span></div><h3>Netflix</h3><p>Layanan hiburan streaming. Tanyakan paket resmi dan ketersediaan.</p><div class="card-bottom"><div class="price"><b>Hubungi admin</b>Harga sesuai paket resmi</div><button class="btn order" data-product="Netflix">Pesan</button></div></article>
+    <article class="card" data-category="music"><div class="product-top"><div class="product-icon">♫</div><span class="tag">MUSIK</span></div><h3>Spotify</h3><p>Layanan musik dan podcast. Tanyakan opsi berlangganan resmi.</p><div class="card-bottom"><div class="price"><b>Hubungi admin</b>Harga sesuai paket resmi</div><button class="btn order" data-product="Spotify">Pesan</button></div></article>
+    <article class="card" data-category="streaming"><div class="product-top"><div class="product-icon">D+</div><span class="tag">STREAMING</span></div><h3>Disney+</h3><p>Hiburan film dan serial melalui penawaran resmi yang tersedia.</p><div class="card-bottom"><div class="price"><b>Hubungi admin</b>Harga sesuai paket resmi</div><button class="btn order" data-product="Disney+">Pesan</button></div></article>
+    <article class="card" data-category="streaming"><div class="product-top"><div class="product-icon">V</div><span class="tag">STREAMING</span></div><h3>Viu</h3><p>Konten hiburan Asia. Tanyakan pilihan paket resmi.</p><div class="card-bottom"><div class="price"><b>Hubungi admin</b>Harga sesuai paket resmi</div><button class="btn order" data-product="Viu">Pesan</button></div></article>
+    <article class="card" data-category="productivity"><div class="product-top"><div class="product-icon">M</div><span class="tag">PRODUKTIVITAS</span></div><h3>Microsoft 365</h3><p>Aplikasi produktivitas melalui lisensi dan kanal penjualan resmi.</p><div class="card-bottom"><div class="price"><b>Hubungi admin</b>Harga sesuai lisensi</div><button class="btn order" data-product="Microsoft 365">Pesan</button></div></article>
+    <article class="card" data-category="productivity"><div class="product-top"><div class="product-icon">C</div><span class="tag">PRODUKTIVITAS</span></div><h3>Canva</h3><p>Solusi desain melalui paket atau lisensi yang memang tersedia untuk dijual.</p><div class="card-bottom"><div class="price"><b>Hubungi admin</b>Harga sesuai lisensi</div><button class="btn order" data-product="Canva">Pesan</button></div></article>
+  </div>
+  <div class="note">Catatan: Logo dan nama layanan adalah milik masing-masing pemegang merek. Katalog ini merupakan contoh awal; produk hanya boleh ditawarkan setelah jalur distribusi, lisensi, dan izin penjualannya terkonfirmasi.</div>
+</div></section>
+<section id="keunggulan"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Kenapa Fahsall</div><h2>Simple. Clear. Reliable.</h2><p>Pengalaman belanja digital yang jelas dari awal hingga selesai.</p></div></div>
+<div class="features"><div class="feature"><div class="eyebrow">01 / TRANSPARAN</div><b>Informasi jelas</b><p>Detail paket, harga, masa aktif, dan ketentuan dijelaskan sebelum pembayaran.</p></div><div class="feature"><div class="eyebrow">02 / SUPPORT</div><b>Bantuan admin</b><p>Calon pembeli dapat bertanya tentang ketersediaan dan cara pemesanan.</p></div><div class="feature"><div class="eyebrow">03 / RESMI</div><b>Jalur yang benar</b><p>Penawaran hanya untuk produk dan lisensi yang boleh didistribusikan kembali.</p></div></div>
+</div></section>
+<section id="kontak"><div class="wrap"><div class="contact"><div><div class="eyebrow">Need assistance?</div><h2>Let's talk with Fahsall.</h2><p>Hubungi admin untuk menanyakan produk, harga, dan ketersediaan.</p></div><a class="btn wa-main" href="#">Chat WhatsApp</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b style="color:#f7f7f5;letter-spacing:2px">FAHSALL<span style="color:#d6b66c">.</span> PREMIUM</b><br>Your Digital Lifestyle</div><div>© <span id="year"></span> Fahsall Premium. All rights reserved.<br>Independent digital store concept; not affiliated with listed brands.</div></div></footer>
+<a class="btn float-wa wa-main" href="#">WhatsApp Admin</a>
+<script>
+// GANTI nomor berikut dengan nomor WhatsApp admin format internasional tanpa tanda + atau spasi.
+// Contoh Indonesia: 62812XXXXXXXX
+const ADMIN_WHATSAPP = "6281511411035";
+function waLink(message){return "https://wa.me/"+ADMIN_WHATSAPP+"?text="+encodeURIComponent(message)}
+document.querySelectorAll(".order").forEach(button=>button.addEventListener("click",()=>{
+  const product=button.dataset.product;
+  window.open(waLink("Halo Admin Fahsall Premium, saya ingin menanyakan ketersediaan dan harga resmi untuk "+product+"."),"_blank","noopener");
+}));
+document.querySelectorAll(".wa-main").forEach(link=>{link.href=waLink("Halo Admin Fahsall Premium, saya ingin bertanya tentang produk digital yang tersedia.");link.target="_blank";link.rel="noopener"});
+document.querySelectorAll(".filter").forEach(button=>button.addEventListener("click",()=>{
+  document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));button.classList.add("active");
+  const filter=button.dataset.filter;
+  document.querySelectorAll(".card").forEach(card=>card.style.display=(filter==="all"||card.dataset.category===filter)?"flex":"none");
+}));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
